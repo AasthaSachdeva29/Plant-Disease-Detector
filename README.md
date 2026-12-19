@@ -200,4 +200,4 @@ npm run dev
 - Ensure `trained_model.keras`, `class_names.json`, and `diseases.json` are present in their appropriate directories as documented in the Project Structure.
 
 ---
-[GitHub Repository](https://github.com/MayurChaudhari007/Plant-Disease-Prediction)
+
